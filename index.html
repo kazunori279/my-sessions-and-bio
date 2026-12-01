@@ -82,8 +82,7 @@
         <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
           <a href="#about" class="hover:text-brand-400 transition" data-i18n="navAbout">About</a>
           <a href="#highlights" class="hover:text-brand-400 transition" data-i18n="navWorks">Works</a>
-          <a href="#archive" class="hover:text-brand-400 transition" data-i18n="navArchive">All Publications</a>
-          <a href="#events" class="hover:text-brand-400 transition" data-i18n="navEvents">Events</a>
+          <a href="#archive" class="hover:text-brand-400 transition" data-i18n="navArchive">All Activities</a>
         </nav>
 
         <div class="h-4 w-px bg-slate-800 hidden md:block"></div>
@@ -211,35 +210,20 @@
       <p class="hidden text-sm text-slate-400 text-center py-8" id="featuredEmpty" data-i18n="noResults">No items match this filter.</p>
     </section>
 
-    <!-- All Publications Archive -->
+    <!-- All Activities Archive -->
     <section id="archive" class="space-y-6">
       <div class="border-b border-slate-800 pb-6">
         <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-400 mb-1">
           <i data-lucide="library" class="w-3.5 h-3.5"></i> <span data-i18n="archiveKicker">Complete Index</span>
         </div>
-        <h2 class="text-3xl font-extrabold text-white tracking-tight" data-i18n="archiveTitle">All Publications (2026 &amp; 2025)</h2>
+        <h2 class="text-3xl font-extrabold text-white tracking-tight" data-i18n="archiveTitle">All Activities (2026 &amp; 2025)</h2>
         <p class="text-slate-400 text-sm mt-1" data-i18n="archiveLead">
-          Every blog post, video, codelab, workshop and code sample published in 2026 and 2025. Earlier years are in the
+          Every talk, blog post, video, codelab, workshop and code sample from 2026 and 2025. Earlier years are in the
           <a href="https://github.com/kazunori279/my-sessions-and-bio#blog-posts-videos-and-demos" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline">README archive</a>.
         </p>
       </div>
 
       <div id="archiveContainer" class="space-y-10"></div>
-    </section>
-
-    <!-- Events -->
-    <section id="events" class="rounded-3xl bg-slate-900/60 border border-slate-800 p-8 sm:p-10 space-y-6">
-      <div class="flex items-center gap-3">
-        <div class="p-2.5 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
-          <i data-lucide="mic" class="w-5 h-5"></i>
-        </div>
-        <div>
-          <h2 class="text-2xl font-bold text-white tracking-tight" data-i18n="eventsTitle">Keynotes &amp; Speaking Events</h2>
-          <p class="text-slate-400 text-sm" data-i18n="eventsLead">Conference appearances and technical keynotes</p>
-        </div>
-      </div>
-
-      <div id="eventsContainer" class="space-y-6"></div>
     </section>
 
     <!-- Footer -->
@@ -266,8 +250,7 @@
       navRole: 'Cloud AI, Google',
       navAbout: 'About',
       navWorks: 'Works',
-      navArchive: 'All Publications',
-      navEvents: 'Events',
+      navArchive: 'All Activities',
       heroBadge: 'Featured on Newsweek, The New Yorker & Google I/O',
       heroTitle: 'Staff Developer Advocate, Cloud AI, Google',
       heroName: 'Kaz Sato',
@@ -288,10 +271,8 @@
       catCode: 'Code & Hardware',
       noResults: 'No items match this filter.',
       archiveKicker: 'Complete Index',
-      archiveTitle: 'All Publications (2026 & 2025)',
-      archiveLead: 'Every blog post, video, codelab, workshop and code sample published in 2026 and 2025. Earlier years are in the <a href="https://github.com/kazunori279/my-sessions-and-bio#blog-posts-videos-and-demos" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline">README archive</a>.',
-      eventsTitle: 'Keynotes & Speaking Events',
-      eventsLead: 'Conference appearances and technical keynotes',
+      archiveTitle: 'All Activities (2026 & 2025)',
+      archiveLead: 'Every talk, blog post, video, codelab, workshop and code sample from 2026 and 2025. Earlier years are in the <a href="https://github.com/kazunori279/my-sessions-and-bio#blog-posts-videos-and-demos" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline">README archive</a>.',
       footerRepo: 'GitHub Repository',
       footerBlog: 'Google Cloud Blog',
       footerTop: 'Back to Top ↑',
@@ -316,15 +297,15 @@
       groupVideos: 'Videos',
       groupDemos: 'Demos & apps',
       groupCode: 'Code & samples',
-      groupWorkshops: 'Workshops & sessions'
+      groupWorkshops: 'Workshops & sessions',
+      groupEvents: 'Keynotes & speaking events'
     },
     ja: {
       navName: '佐藤 一憲',
       navRole: 'Google Cloud AI',
       navAbout: 'プロフィール',
       navWorks: '主な仕事',
-      navArchive: '全コンテンツ',
-      navEvents: '登壇',
+      navArchive: '全活動',
       heroBadge: 'Newsweek 誌、The New Yorker 誌、Google I/O で紹介',
       heroTitle: 'グーグル合同会社 Cloud AI デベロッパーアドボケイト',
       heroName: '佐藤 一憲',
@@ -345,10 +326,8 @@
       catCode: 'コード・ハードウェア',
       noResults: '条件に一致するものがありません。',
       archiveKicker: '全一覧',
-      archiveTitle: '全コンテンツ（2026 年・2025 年）',
-      archiveLead: '2026 年と 2025 年に公開したブログ、動画、Codelab、ワークショップ、コードサンプルの全一覧です。それ以前の年は <a href="https://github.com/kazunori279/my-sessions-and-bio#blog-posts-videos-and-demos" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline">README のアーカイブ</a> をご覧ください。',
-      eventsTitle: '基調講演・登壇イベント',
-      eventsLead: 'カンファレンス登壇と技術基調講演',
+      archiveTitle: '全活動（2026 年・2025 年）',
+      archiveLead: '2026 年と 2025 年の登壇、ブログ、動画、Codelab、ワークショップ、コードサンプルの全一覧です。それ以前の年は <a href="https://github.com/kazunori279/my-sessions-and-bio#blog-posts-videos-and-demos" target="_blank" rel="noopener noreferrer" class="text-brand-400 hover:underline">README のアーカイブ</a> をご覧ください。',
       footerRepo: 'GitHub リポジトリ',
       footerBlog: 'Google Cloud ブログ',
       footerTop: 'ページ先頭へ ↑',
@@ -372,7 +351,8 @@
       groupVideos: '動画',
       groupDemos: 'デモ・アプリ',
       groupCode: 'コード・サンプル',
-      groupWorkshops: 'ワークショップ・セッション'
+      groupWorkshops: 'ワークショップ・セッション',
+      groupEvents: '基調講演・登壇イベント'
     }
   };
 
@@ -908,8 +888,20 @@
     const html = ARCHIVE
       .filter(y => activeYear === 'all' || String(y.year) === activeYear)
       .map(y => {
-        const groups = y.groups.map(g => {
+        const events = (EVENTS.find(e => e.year === y.year) || { items: [] }).items;
+        const yearGroups = events.length
+          ? [{ key: 'groupEvents', icon: 'mic', items: events }, ...y.groups]
+          : y.groups;
+        const groups = yearGroups.map(g => {
           const rows = g.items.map(it => {
+            if (it.flag) {
+              return `<li class="flex items-start justify-between gap-3 py-1.5 border-b border-slate-800/50 last:border-0">
+                      <span class="flex items-start gap-2">
+                        <span class="text-sm leading-5 shrink-0">${it.flag}</span>
+                        <span class="text-sm text-slate-300">${esc(lang === 'ja' ? it.ja : it.en)}</span>
+                      </span><span class="text-[11px] text-slate-500 shrink-0 text-right">${esc(lang === 'ja' ? it.locJa : it.locEn)}</span>
+                    </li>`;
+            }
             const name = esc(lang === 'ja' && it.nj ? it.nj : it.n);
             const meta = it.meta ? `<span class="text-[11px] text-slate-500 font-mono shrink-0">${esc(it.meta)}</span>` : '';
             const body = it.u
@@ -942,27 +934,6 @@
     document.getElementById('archiveContainer').innerHTML = html;
   }
 
-  function renderEvents() {
-    const html = EVENTS
-      .filter(y => activeYear === 'all' || String(y.year) === activeYear)
-      .map(y => {
-        const cards = y.items.map(ev => `
-          <div class="p-4 rounded-2xl bg-slate-950/60 border border-slate-800/80 hover:border-slate-700 transition flex items-start gap-3">
-            <div class="text-xl leading-none">${ev.flag}</div>
-            <div>
-              <h4 class="text-sm font-bold text-white">${esc(lang === 'ja' ? ev.ja : ev.en)}</h4>
-              <p class="text-xs text-slate-400 mt-0.5">${esc(lang === 'ja' ? ev.locJa : ev.locEn)}</p>
-            </div>
-          </div>`).join('');
-        return `
-          <div class="space-y-3">
-            <h3 class="text-sm font-bold text-slate-400 font-mono">${y.year}</h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">${cards}</div>
-          </div>`;
-      }).join('');
-    document.getElementById('eventsContainer').innerHTML = html;
-  }
-
   function applyStaticI18n() {
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -993,7 +964,6 @@
     paintFilterButtons();
     renderFeatured();
     renderArchive();
-    renderEvents();
     lucide.createIcons();
   }
 
