@@ -50,6 +50,7 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 ### 2026 blogs, docs and demos
 
 - Google Developers Blog: [From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/)
+- Google Developers Blog: [Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK](https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/)
 - GitHub GoogleCloudPlatform repo: [Agent Retrieval notebooks: managed ingestion, SearchDocuments and video search](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/embeddings/agent-retrieval-search-documents.ipynb)
 - GitHub repo: [Agent Swarm Playbook — Antigravity /swarm skill, scripts and samples](https://github.com/kazunori279/agy-swarm-playbook)
 - GitHub repo: [issuelooper — swarm of coding agents working through issues](https://github.com/kazunori279/issuelooper)
@@ -242,6 +243,13 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 ## 2026
 
 - DevFest Tokyo 2026 (Google Developer Group Tokyo) (Tokyo)
+- DevFest GDGoC Japan Hackathon 2026 Demo Day, judge (Tokyo)
+- APAC GDE Roundtable on Gemini 4 (online)
+- Agentic AI Summit '26 Fall, keynote MC and breakout (Tokyo)
+- Build with Gemini Jakarta (Jakarta)
+- 2026 KR Dev Community Summit, Agent CLI hands-on (South Korea)
+- Google DeepMind AI Hackathon, mentor and judge (Seoul)
+- Build with Gemini Seoul (Seoul)
 - Google Cloud Technical Series (Singapore)
 - Google Cloud Next '26 Las Vegas
 - Google Cloud Next '26 Tokyo
