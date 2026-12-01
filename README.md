@@ -242,32 +242,32 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ## 2026
 
-- DevFest Tokyo 2026 (Google Developer Group Tokyo) (Tokyo)
-- DevFest GDGoC Japan Hackathon 2026 Demo Day, judge (Tokyo)
+- [DevFest Tokyo 2026 (Google Developer Group Tokyo)](https://gdg-tokyo.connpass.com/event/405628/) (Tokyo)
+- [DevFest GDGoC Japan Hackathon 2026 Demo Day](https://www.youtube.com/watch?v=S4FLSVVrIyY), judge (Tokyo)
 - APAC GDE Roundtable on Gemini 4 (online)
-- Agentic AI Summit '26 Fall, keynote MC and breakout (Tokyo)
-- Build with Gemini Jakarta (Jakarta)
+- [Agentic AI Summit '26 Fall](https://cloudonair.withgoogle.com/events/agentic-ai-summit-26-fall), keynote MC and breakout (Tokyo)
+- [Build with Gemini Jakarta](https://cloud.google.com/events/build-with-gemini-jakarta) (Jakarta)
 - 2026 KR Dev Community Summit, Agent CLI hands-on (South Korea)
-- Google DeepMind AI Hackathon, mentor and judge (Seoul)
-- Build with Gemini Seoul (Seoul)
-- Google Cloud Technical Series (Singapore)
-- Google Cloud Next '26 Las Vegas
-- Google Cloud Next '26 Tokyo
-- Build with Gemini World Tour Tokyo (Track 2: Platform Builders)
-- GDG Tokyo, ADK Gemini Live API Toolkit workshop
-- Google AI Dojo hands-on workshop (Tokyo)
+- [Google DeepMind AI Hackathon](https://cerebralvalley.ai/e/google-deepmind-ai-hackathon), mentor and judge (Seoul)
+- [Build with Gemini Seoul](https://cloud.google.com/events/intl/ko-kr/build-with-gemini-seoul/all-builders-day) (Seoul)
+- [Google Cloud Technical Series](https://cloudonair.withgoogle.com/events/apac-cts-onboard?talk=t4-d1-eng) (Singapore)
+- [Google Cloud Next '26 Las Vegas](https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26)
+- [Google Cloud Next '26 Tokyo](https://www.googlecloudevents.com/next-tokyo/)
+- [Build with Gemini World Tour Tokyo](https://cloudonair.withgoogle.com/events/build-with-gemini26q3) (Track 2: Platform Builders)
+- [GDG Tokyo, ADK Gemini Live API Toolkit workshop](https://adk.connpass.com/event/387527/)
+- [Google AI Dojo hands-on workshop](https://googleaidojo.connpass.com/event/387049/) (Tokyo)
 - AI DevTalks Live with Google Cloud, Ep 9 / 11 / 12 (online)
-- Agentic AI Bootcamp 2026 Winter (online)
+- [Agentic AI Bootcamp 2026 Winter](https://cloudonair.withgoogle.com/events/gcpho0122) (online)
 
 ## 2025
 
-- Google Cloud Next '25 Las Vegas
-- Google Cloud Next '25 Tokyo
-- DevFest Tokyo and Okayama
-- AI & Research Data Ecosystem Hokkaido Consortium
-- AI Agent Bootcamp (online)
+- [Google Cloud Next '25 Las Vegas](https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next25)
+- [Google Cloud Next '25 Tokyo](https://www.googlecloudevents.com/next-tokyo-25)
+- [DevFest Tokyo 2025](https://gdg-tokyo.connpass.com/event/369416/) and [DevFest Okayama 2025](https://www.okayama-u.ac.jp/tp/event/event_id3750.html)
+- [AI & Research Data Ecosystem Hokkaido Consortium](https://www.lib.hokudai.ac.jp/consortium/)
+- [AI Agent Bootcamp](https://cloudonair.withgoogle.com/handson-2025-h2) (online)
 - Cloud hands-on seminar (online)
-- ADK Community Call (online)
+- [ADK Community Call](https://www.youtube.com/live/usxqkeENUwc) (online)
 
 ## 2024
 

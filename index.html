@@ -706,31 +706,32 @@
   // ---------------------------------------------------------------------------
   const EVENTS = [
     { year: 2026, items: [
-      { flag: '🇯🇵', en: 'DevFest Tokyo 2026 (Google Developer Group Tokyo)', ja: 'Google Developer Group DevFest Tokyo 2026', locEn: 'Tokyo, Japan', locJa: '東京' },
-      { flag: '🇯🇵', en: 'DevFest GDGoC Japan Hackathon 2026 Demo Day (judge)', ja: 'DevFest GDGoC Japan Hackathon 2026 Demo Day（審査員）', locEn: 'Tokyo, Japan', locJa: '東京' },
+      { flag: '🇯🇵', en: 'DevFest Tokyo 2026 (Google Developer Group Tokyo)', ja: 'Google Developer Group DevFest Tokyo 2026', locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://gdg-tokyo.connpass.com/event/405628/' },
+      { flag: '🇯🇵', en: 'DevFest GDGoC Japan Hackathon 2026 Demo Day (judge)', ja: 'DevFest GDGoC Japan Hackathon 2026 Demo Day（審査員）', locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://www.youtube.com/watch?v=S4FLSVVrIyY' },
       { flag: '💻', en: 'APAC GDE Roundtable (Gemini 4)', ja: 'APAC GDE ラウンドテーブル（Gemini 4）', locEn: 'Online', locJa: 'オンライン' },
-      { flag: '🇯🇵', en: "Agentic AI Summit '26 Fall (keynote MC and breakout)", ja: "Agentic AI Summit '26 Fall（基調講演 MC・ブレイクアウト）", locEn: 'Tokyo, Japan', locJa: '東京' },
-      { flag: '🇮🇩', en: 'Build with Gemini Jakarta', ja: 'Build with Gemini ジャカルタ', locEn: 'Jakarta, Indonesia', locJa: 'ジャカルタ（インドネシア）' },
+      { flag: '🇯🇵', en: "Agentic AI Summit '26 Fall (keynote MC and breakout)", ja: "Agentic AI Summit '26 Fall（基調講演 MC・ブレイクアウト）", locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://cloudonair.withgoogle.com/events/agentic-ai-summit-26-fall' },
+      { flag: '🇮🇩', en: 'Build with Gemini Jakarta', ja: 'Build with Gemini ジャカルタ', locEn: 'Jakarta, Indonesia', locJa: 'ジャカルタ（インドネシア）', u: 'https://cloud.google.com/events/build-with-gemini-jakarta' },
       { flag: '🇰🇷', en: '2026 KR Dev Community Summit (Agent CLI hands-on)', ja: '2026 KR Dev Community Summit（Agent CLI ハンズオン）', locEn: 'South Korea', locJa: '韓国' },
-      { flag: '🇰🇷', en: 'Google DeepMind AI Hackathon (mentor and judge)', ja: 'Google DeepMind AI Hackathon（メンター・審査員）', locEn: 'Seoul, South Korea', locJa: 'ソウル（韓国）' },
-      { flag: '🇰🇷', en: 'Build with Gemini Seoul', ja: 'Build with Gemini ソウル', locEn: 'Seoul, South Korea', locJa: 'ソウル（韓国）' },
-      { flag: '🎰', en: "Google Cloud Next '26", ja: "Google Cloud Next '26", locEn: 'Las Vegas, USA', locJa: 'ラスベガス（米国）' },
-      { flag: '🇯🇵', en: "Google Cloud Next '26 Tokyo", ja: "Google Cloud Next '26 東京", locEn: 'Tokyo, Japan', locJa: '東京' },
-      { flag: '🇯🇵', en: 'Build with Gemini World Tour Tokyo', ja: 'Build with Gemini World Tour 東京', locEn: 'Tokyo, Japan', locJa: '東京' },
-      { flag: '🇸🇬', en: 'Google Cloud Technical Series', ja: 'Google Cloud Technical Series', locEn: 'Singapore', locJa: 'シンガポール' },
-      { flag: '🇯🇵', en: 'GDG Tokyo — ADK Gemini Live API Toolkit workshop', ja: 'GDG Tokyo — ADK Gemini Live API Toolkit ワークショップ', locEn: 'Tokyo, Japan', locJa: '東京' },
-      { flag: '🇯🇵', en: 'Google AI Dojo hands-on workshop', ja: 'Google AI Dojo ハンズオンワークショップ', locEn: 'Tokyo, Japan', locJa: '東京' },
+      { flag: '🇰🇷', en: 'Google DeepMind AI Hackathon (mentor and judge)', ja: 'Google DeepMind AI Hackathon（メンター・審査員）', locEn: 'Seoul, South Korea', locJa: 'ソウル（韓国）', u: 'https://cerebralvalley.ai/e/google-deepmind-ai-hackathon' },
+      { flag: '🇰🇷', en: 'Build with Gemini Seoul', ja: 'Build with Gemini ソウル', locEn: 'Seoul, South Korea', locJa: 'ソウル（韓国）', u: 'https://cloud.google.com/events/intl/ko-kr/build-with-gemini-seoul/all-builders-day' },
+      { flag: '🎰', en: "Google Cloud Next '26", ja: "Google Cloud Next '26", locEn: 'Las Vegas, USA', locJa: 'ラスベガス（米国）', u: 'https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26' },
+      { flag: '🇯🇵', en: "Google Cloud Next '26 Tokyo", ja: "Google Cloud Next '26 東京", locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://www.googlecloudevents.com/next-tokyo/' },
+      { flag: '🇯🇵', en: 'Build with Gemini World Tour Tokyo', ja: 'Build with Gemini World Tour 東京', locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://cloudonair.withgoogle.com/events/build-with-gemini26q3' },
+      { flag: '🇸🇬', en: 'Google Cloud Technical Series', ja: 'Google Cloud Technical Series', locEn: 'Singapore', locJa: 'シンガポール', u: 'https://cloudonair.withgoogle.com/events/apac-cts-onboard?talk=t4-d1-eng' },
+      { flag: '🇯🇵', en: 'GDG Tokyo — ADK Gemini Live API Toolkit workshop', ja: 'GDG Tokyo — ADK Gemini Live API Toolkit ワークショップ', locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://adk.connpass.com/event/387527/' },
+      { flag: '🇯🇵', en: 'Google AI Dojo hands-on workshop', ja: 'Google AI Dojo ハンズオンワークショップ', locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://googleaidojo.connpass.com/event/387049/' },
       { flag: '💻', en: 'AI DevTalks Live (Ep 9, 11, 12)', ja: 'AI DevTalks Live（Ep 9・11・12）', locEn: 'Online', locJa: 'オンライン' },
-      { flag: '💻', en: 'Agentic AI Bootcamp 2026 Winter', ja: 'Agentic AI Bootcamp 2026 Winter', locEn: 'Online', locJa: 'オンライン' }
+      { flag: '💻', en: 'Agentic AI Bootcamp 2026 Winter', ja: 'Agentic AI Bootcamp 2026 Winter', locEn: 'Online', locJa: 'オンライン', u: 'https://cloudonair.withgoogle.com/events/gcpho0122' }
     ]},
     { year: 2025, items: [
-      { flag: '🎰', en: "Google Cloud Next '25", ja: "Google Cloud Next '25", locEn: 'Las Vegas, USA', locJa: 'ラスベガス（米国）' },
-      { flag: '🇯🇵', en: "Google Cloud Next '25 Tokyo", ja: "Google Cloud Next '25 東京", locEn: 'Tokyo, Japan', locJa: '東京' },
-      { flag: '🇯🇵', en: 'DevFest Tokyo and Okayama', ja: 'DevFest 東京・岡山', locEn: 'Tokyo / Okayama, Japan', locJa: '東京・岡山' },
-      { flag: '🇯🇵', en: 'AI & Research Data Ecosystem Hokkaido Consortium', ja: 'AI・研究データエコシステム北海道コンソーシアム', locEn: 'Hokkaido, Japan', locJa: '北海道' },
-      { flag: '💻', en: 'AI Agent Bootcamp (ADK + Vector Search)', ja: 'AI Agent Bootcamp（ADK + Vector Search）', locEn: 'Online', locJa: 'オンライン' },
+      { flag: '🎰', en: "Google Cloud Next '25", ja: "Google Cloud Next '25", locEn: 'Las Vegas, USA', locJa: 'ラスベガス（米国）', u: 'https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next25' },
+      { flag: '🇯🇵', en: "Google Cloud Next '25 Tokyo", ja: "Google Cloud Next '25 東京", locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://www.googlecloudevents.com/next-tokyo-25' },
+      { flag: '🇯🇵', en: 'DevFest Tokyo 2025', ja: 'DevFest Tokyo 2025', locEn: 'Tokyo, Japan', locJa: '東京', u: 'https://gdg-tokyo.connpass.com/event/369416/' },
+      { flag: '🇯🇵', en: 'DevFest Okayama 2025', ja: 'DevFest Okayama 2025', locEn: 'Okayama, Japan', locJa: '岡山', u: 'https://www.okayama-u.ac.jp/tp/event/event_id3750.html' },
+      { flag: '🇯🇵', en: 'AI & Research Data Ecosystem Hokkaido Consortium', ja: 'AI・研究データエコシステム北海道コンソーシアム', locEn: 'Hokkaido, Japan', locJa: '北海道', u: 'https://www.lib.hokudai.ac.jp/consortium/' },
+      { flag: '💻', en: 'AI Agent Bootcamp (ADK + Vector Search)', ja: 'AI Agent Bootcamp（ADK + Vector Search）', locEn: 'Online', locJa: 'オンライン', u: 'https://cloudonair.withgoogle.com/handson-2025-h2' },
       { flag: '💻', en: 'Cloud hands-on seminar (Gemini + ADK + Vector Search)', ja: 'Cloud ハンズオンセミナー（Gemini + ADK + Vector Search）', locEn: 'Online', locJa: 'オンライン' },
-      { flag: '💻', en: 'ADK Community Call', ja: 'ADK コミュニティコール', locEn: 'Online', locJa: 'オンライン' }
+      { flag: '💻', en: 'ADK Community Call', ja: 'ADK コミュニティコール', locEn: 'Online', locJa: 'オンライン', u: 'https://www.youtube.com/live/usxqkeENUwc' }
     ]}
   ];
 
@@ -898,7 +899,9 @@
               return `<li class="flex items-start justify-between gap-3 py-1.5 border-b border-slate-800/50 last:border-0">
                       <span class="flex items-start gap-2">
                         <span class="text-sm leading-5 shrink-0">${it.flag}</span>
-                        <span class="text-sm text-slate-300">${esc(lang === 'ja' ? it.ja : it.en)}</span>
+                        ${it.u
+                          ? `<a href="${esc(it.u)}" target="_blank" rel="noopener noreferrer" class="text-sm text-slate-300 hover:text-brand-400 transition">${esc(lang === 'ja' ? it.ja : it.en)}</a>`
+                          : `<span class="text-sm text-slate-300">${esc(lang === 'ja' ? it.ja : it.en)}</span>`}
                       </span><span class="text-[11px] text-slate-500 shrink-0 text-right">${esc(lang === 'ja' ? it.locJa : it.locEn)}</span>
                     </li>`;
             }
