@@ -242,6 +242,7 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ## 2026
 
+- [Agentic AI 文化祭 (5th Agentic AI Hackathon with Google Cloud)](https://connpass.com/event/410653/), finals judge (Tokyo)
 - [DevFest Tokyo 2026 (Google Developer Group Tokyo)](https://gdg-tokyo.connpass.com/event/405628/) (Tokyo)
 - [DevFest GDGoC Japan Hackathon 2026 Demo Day](https://www.youtube.com/watch?v=S4FLSVVrIyY), judge (Tokyo)
 - APAC GDE Roundtable on Gemini 4 (online)
