@@ -49,6 +49,13 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ### 2026 blogs, docs and demos
 
+- Google Developers Blog: [From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/)
+- GitHub GoogleCloudPlatform repo: [Agent Retrieval notebooks: managed ingestion, SearchDocuments and video search](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/embeddings/agent-retrieval-search-documents.ipynb)
+- GitHub repo: [Agent Swarm Playbook — Antigravity /swarm skill, scripts and samples](https://github.com/kazunori279/agy-swarm-playbook)
+- GitHub repo: [issuelooper — swarm of coding agents working through issues](https://github.com/kazunori279/issuelooper)
+- GitHub repo: [ADK Live AI Concierge (Raspberry Pi voice agent)](https://github.com/kazunori279/adk-live-ai-concierge)
+- GitHub repo: [Lean 4 executable spec + Hypothesis differential testing (tic-tac-toe)](https://github.com/kazunori279/lean4-tictactoe-test)
+- GitHub repo: [fpga-open-vocab — open-vocabulary detection distilled onto an FPGA](https://github.com/kazunori279/fpga-open-vocab)
 - Chrome extension: [Interpretab — real-time browser & voice translator](https://kazunori279.github.io/interpretab/) powered by Gemini Live API, and [Slide deck on architecture & internals](https://kazunori279.github.io/interpretab/slides/)
 - Next Tokyo '26 demo: [事例の森 (Case Studies Forest)](https://casestudiesforest-live-136865672131.us-central1.run.app/chat) — Japanese voice-search agent for customer case studies
 - Next Tokyo '26 demo: [Scale Agents Control Room](https://scale-control-room-nhhfh7g7iq-uc.a.run.app/ui/) — Multi-agent control room across ADK, LangGraph and CrewAI narrated by Gemini 3.1 Flash Live
@@ -234,6 +241,7 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ## 2026
 
+- DevFest Tokyo 2026 (Google Developer Group Tokyo) (Tokyo)
 - Google Cloud Technical Series (Singapore)
 - Google Cloud Next '26 Las Vegas
 - Google Cloud Next '26 Tokyo
