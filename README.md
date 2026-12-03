@@ -49,6 +49,8 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ### 2026 blogs, docs and demos
 
+- Medium post: [Agent swarm development with Antigravity — Part 1](https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777) & [Part 2](https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-2-a-12-hour-benchmark-and-the-agy-swarm-playbook-178269b7d3c9)
+- Zenn post (JP): [Antigravity で始めるエージェントスウォーム開発（前編）](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) & [（後編）](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2)
 - Google Developers Blog: [From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/)
 - Google Developers Blog: [Step by Step guide: Build a Voice Agent That Never Goes Silent using ADK](https://developers.googleblog.com/step-by-step-guide-build-a-voice-agent-that-never-goes-silent-using-adk/)
 - GitHub GoogleCloudPlatform repo: [Agent Retrieval notebooks: managed ingestion, SearchDocuments and video search](https://github.com/GoogleCloudPlatform/generative-ai/blob/main/embeddings/agent-retrieval-search-documents.ipynb)
