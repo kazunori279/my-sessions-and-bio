@@ -34,7 +34,6 @@ Google Cloud AIチームのデベロッパーアドボケイトとしてGoogle C
 - [LensMosaic](https://lens-mosaic-761793285222.us-central1.run.app/): Search across roughly 1 million items from a Mercari product dataset in milliseconds.
 Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Embedding 2. [GitHub repo](https://github.com/kazunori279/lens-mosaic)
 - [Live Translator](https://live-translation-761793285222.us-central1.run.app/): Live audio translation with Gemini Live API. [GitHub repo](https://github.com/kazunori279/live-translator)
-- [Hotel Concierge Agent](https://grounding-demo-761793285222.us-east1.run.app/): Gemini grounding demo with Search, Maps and Vector Search 2.0 
 - [ADK Gemini Live API Toolkit Demo](https://bidi-demo-761793285222.us-central1.run.app/): A simple demo for ADK Gemini Live API Toolkit. [GitHub repo](https://github.com/google/adk-samples/tree/main/python/agents/bidi-demo)
 - [Agent Platform Vector Search 2.0 Try It](https://ac-web2-761793285222.us-central1.run.app/): Easy try-it demo for Vector Search 2.0
 
