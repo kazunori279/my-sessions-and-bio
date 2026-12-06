@@ -243,6 +243,8 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ## 2026
 
+- [Google AI Dojo Season 3](https://developers-jp.googleblog.com/2026/11/125126-google-ai-dojo-season-3-ai-2.html), Day 2 special session (online)
+- [DevFest 2026 @金沢工業大学](https://gdsckit.connpass.com/event/406336/), keynote (Ishikawa)
 - [Agentic AI 文化祭 (5th Agentic AI Hackathon with Google Cloud)](https://connpass.com/event/410653/), finals judge (Tokyo)
 - [DevFest Tokyo 2026 (Google Developer Group Tokyo)](https://gdg-tokyo.connpass.com/event/405628/) (Tokyo)
 - [DevFest GDGoC Japan Hackathon 2026 Demo Day](https://www.youtube.com/watch?v=S4FLSVVrIyY), judge (Tokyo)
