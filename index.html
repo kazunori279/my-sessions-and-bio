@@ -363,6 +363,18 @@
   // ---------------------------------------------------------------------------
   const FEATURED = [
     {
+      year: 2026, c: 'article', k: 'kindArticle', accent: 'cyan',
+      m: { t: 'img', src: 'https://static.zenn.studio/user-upload/deployed-images/91d212f152224dc69ecf72ba.jpg?sha=b9c0f128efbafa261442be859098e9ffc11bc787', fit: 'object-cover' },
+      url: 'https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check',
+      cta: 'linkRead',
+      title: { en: 'Adding Lean 4 formal verification to an Antigravity agent swarm (JP)', ja: 'Antigravity のスウォーム開発環境に Lean の形式検証を導入する' },
+      desc: {
+        en: 'Japanese Zenn guide on running Lean 4 spec checks before coding agents implement a feature. Covers turning Markdown specs into Lean proofs, fixing a worker claim race with Git refs, and where formal methods fall short.',
+        ja: 'コーディングエージェントが実装する前に Lean 4 で仕様書の抜け穴を検証する Zenn 記事。Markdown の仕様を Lean の証明に訳す仕組み、Git ref によるダブルブッキング修正、形式検証の限界を解説。'
+      },
+      tags: ['#Lean4', '#Antigravity']
+    },
+    {
       year: 2026, c: 'article', k: 'kindArticle', accent: 'amber',
       m: { t: 'img', src: 'swarm_flow_state.png', fit: 'object-cover' },
       url: 'https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777',
@@ -709,6 +721,7 @@
           { n: 'Agent Retrieval (Vector Search 2.0) — interactive Try It demo', nj: 'Agent Retrieval（Vector Search 2.0）— インタラクティブな Try It デモ', u: 'https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/vector-search-2/try-it' }
         ]},
         { key: 'groupArticles', icon: 'file-text', items: [
+          { n: 'Adding Lean 4 formal verification to an Antigravity agent swarm (Zenn, Japanese)', nj: 'Antigravity のスウォーム開発環境に Lean の形式検証を導入する（Zenn）', u: 'https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check' },
           { n: 'Agent swarm development with Antigravity, Part 1 & 2 (Medium)', nj: 'Agent swarm development with Antigravity, Part 1 & 2（Medium）', u: 'https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777' },
           { n: 'Antigravity で始めるエージェントスウォーム開発（前編・後編、Zenn 日本語版）', nj: 'Antigravity で始めるエージェントスウォーム開発（前編・後編、Zenn）', u: 'https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1' },
           { n: 'From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval (Google Developers Blog)', nj: 'ファイルから出典付き回答まで API 1 回で：Agent Retrieval のマネージド取り込みと SearchDocuments（Google Developers Blog）', u: 'https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/' },
