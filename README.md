@@ -48,6 +48,7 @@ Built with ADK Gemini Live API Toolkit, Vertex AI Vector Search 2, and Gemini Em
 
 ### 2026 blogs, docs and demos
 
+- Medium post: [Find spec gaps before your agents build: Lean for Antigravity swarms](https://medium.com/google-cloud/find-spec-gaps-before-your-agents-build-lean-for-antigravity-swarms-854a0f88f016)
 - Zenn post (JP): [Antigravityのスウォーム開発環境にLeanの形式検証を導入する](https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check)
 - Medium post: [Agent swarm development with Antigravity — Part 1](https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-1-why-swarms-and-what-swarm-offers-966c7c860777) & [Part 2](https://medium.com/google-cloud/agent-swarm-development-with-antigravity-part-2-a-12-hour-benchmark-and-the-agy-swarm-playbook-178269b7d3c9)
 - Zenn post (JP): [Antigravity で始めるエージェントスウォーム開発（前編）](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) & [（後編）](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2)
